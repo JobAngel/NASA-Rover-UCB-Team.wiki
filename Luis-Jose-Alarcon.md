@@ -1,9 +1,9 @@
-# **Semana 24 a 31 de Octubre**
+# **Week 24 - 31 October**
  
-## Pendientes
-* Definir sistema de Pliegue de la estructura del Rover.
-* Definir Estructura Base del Rover
-* Preparar el Primer prototipo CAD, a grandes rasgos de la estructura el rover.
+## To Do
+* Define the fold system of the Rover structure.
+* Define Rover Base Structure
+* Prepare the first CAD prototype, roughly the structure of the rover.
 
 ## Tareas ya realizadas
 * Investigación sobre estructuras para el rover
