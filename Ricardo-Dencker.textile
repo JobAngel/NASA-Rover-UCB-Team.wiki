@@ -1,12 +1,10 @@
-# week 1 04/12/2018
+# Week 1 - 22/10/2018 to 29/10/2018
 ## por hacer
-* crear mi propia pagina
-* investigar acerca de transmisiones mecanicas
-* entrenamiento fisico.
-## HECHO
-* ya esta creada
-* las piezas ya fueron solicitadas al departamento financiero de la universidad
-* 12km al dia con cadencia en relacion a 1-5.
-## problemas detectados
-* i dont have visa, but i will have it.
-* i dont speak english very well. but i will improve it.
+* sacar informacion sobre visa
+* concluir el diseño digital
+* enojar al dr.ing. job l.
+## hecho
+* cree el humanoide conforme a nuestros colores de piel.
+* maneje bici montero-scz
+## PROBLEMS DETECTED
+* me canso musho
